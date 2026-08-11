@@ -1,0 +1,4 @@
+Name: Asha Kumar
+Skills: Java, Spring Boot, React, SQL
+Projects: E-commerce dashboard, Chat app, Resume analyzer
+Experience: 1 year internship in full-stack development
